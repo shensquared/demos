@@ -261,7 +261,8 @@
       .attr("stroke", "#fff")
       .attr("stroke-width", 14)
       .attr("stroke-linejoin", "round")
-      .style("paint-order", "stroke");
+      .style("paint-order", "stroke")
+      .attr("transform", truckTransform); // placed at once, so a new truck never flashes at full size
     sel
       .transition()
       .duration(300)
